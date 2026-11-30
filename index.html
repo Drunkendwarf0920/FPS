@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#10151b">
+  <title>Rail FPS Prototype</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="game">
+    <canvas id="game-canvas"></canvas>
+    <section id="hud" aria-live="polite">
+      <div class="hud-top">
+        <div class="pill" id="state">준비 중</div>
+        <div class="stats">
+          <span>탄약 <b id="ammo">12 / 12</b></span>
+          <span>적 <b id="enemies">0</b></span>
+        </div>
+      </div>
+      <div id="crosshair"><i></i><b></b></div>
+      <div id="message">화면을 누르고 움직여 조준하세요</div>
+      <div class="hud-bottom">
+        <div class="help desktop-help">마우스 누른 채 이동: 조준 · 엄폐 구간에서 버튼 놓기: 엄폐</div>
+        <div class="help mobile-help">화면 터치 후 드래그: 조준 · 엄폐 구간에서 손 떼기: 엄폐</div>
+        <button id="restart" type="button">다시 시작</button>
+      </div>
+    </section>
+    <div id="loading">게임을 불러오는 중...</div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
